@@ -1,0 +1,8 @@
+{
+  "name": "Remix  FreightIQ - Maritime Intelligence",
+  "description": "AI-powered vessel chartering, predictive freight forecasting, and voyage economics optimization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

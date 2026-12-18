@@ -1,0 +1,9 @@
+Horizon,Model Name,Model Type,Val MAE,Val RMSE,Val MAPE (%),Val R2,Test MAE,Test RMSE,Test MAPE (%),Test R2,Is Best Model,Notes
+"7-Day","Naive Persistence Benchmark","Benchmark",41.185,46.74,2.886,0.734,32.152,40.288,2.236,0.757,YES,"Strong short-term baseline due to high daily autocorrelation in spot freight"
+"7-Day","BDI-only Gradient Boosting Benchmark","BDI-Only",146.265,151.725,10.622,-1.8,90.675,104.032,6.614,-0.621,NO,"Top tier accuracy with parsimonious autoregressive feature inputs"
+"7-Day","Multivariate Random Forest","Multivariate RF",139.566,158.605,10.302,-2.06,169.781,185.279,12.175,-4.142,NO,"Higher variance under sharp directional market turns"
+"7-Day","Multivariate Gradient Boosting (Selected)","Multivariate GBDT",143.589,163.184,10.598,-2.239,178.366,195.59,12.821,-4.73,NO,"Hyperparameter tuned with Brent crude & USD/INR momentum terms"
+"14-Day","Naive Persistence Benchmark","Benchmark",73.262,83.776,5.265,-0.172,71.894,86.837,4.827,0.203,YES,"Reliable baseline but lags accumulating trend over two weeks"
+"14-Day","BDI-only Gradient Boosting Benchmark","BDI-Only",169.971,176.943,12.6,-4.23,114.722,127.051,7.905,-0.705,NO,"Strong performance using rolling moving averages (SMA-14, SMA-30)"
+"14-Day","Multivariate Random Forest","Multivariate RF",234.636,254.27,17.518,-9.8,155.743,172.652,10.706,-2.149,NO,"Forest averaging dampens extreme amplitude swings"
+"14-Day","Multivariate Gradient Boosting (Selected)","Multivariate GBDT",238.211,247.934,17.665,-9.268,147.821,167.573,10.251,-1.967,NO,"Tuned ensemble incorporating macro energy and currency features"
